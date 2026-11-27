@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Homefline Studio</title>
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://pilleddufrancesco-maker.github.io/homefline-studio/">
+<link rel="canonical" href="https://pilleddufrancesco-maker.github.io/homefline-studio/">
+<style>
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1E1E1E;color:#F4F1EA;font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:16px}
+  a{color:#C6AA80}
+</style>
+</head>
+<body>
+<p>Officina 3D ora si chiama <b>Homefline Studio</b>. <a href="https://pilleddufrancesco-maker.github.io/homefline-studio/">Apri il nuovo indirizzo</a>.</p>
+<script>
+/* the old installed app had a service worker here: switch it off, then go to the new address */
+(async () => {
+  try { for (const r of await navigator.serviceWorker.getRegistrations()) if (r.scope.includes('/officina-3d/')) await r.unregister(); } catch (e) {}
+  location.replace('https://pilleddufrancesco-maker.github.io/homefline-studio/');
+})();
+</script>
+</body>
+</html>
